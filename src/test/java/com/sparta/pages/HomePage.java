@@ -7,7 +7,7 @@ import net.serenitybdd.core.pages.WebElementFacade;
 
 @DefaultUrl("https://demoblaze.com/")
 public class HomePage extends PageObject {
-    @FindBy(name = "card-img-top img-fluid")
-    private WebElementFacade samsungGalaxyPhone;
+
+
 
 }
