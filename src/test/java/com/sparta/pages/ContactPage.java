@@ -26,9 +26,6 @@ public class ContactPage extends PageObject {
     @FindBy(className="btn-secondary")
     private WebElementFacade closeFormBtn;
 
-    @FindBy(linkText = "Contact")
-    private WebElement contactLink;
-
     @FindBy(className = "modal-body")
     private WebElementFacade formBody;
 
@@ -39,22 +36,23 @@ public class ContactPage extends PageObject {
     }
 
     public void enterEmail(String email){
+
         recipientEmailField.type(email);
     }
     public void enterName(String name){
+
         recipientNameField.type(name);
     }
     public void enterMessage(String message){
+
         messageField.type(message);
     }
     public void submitForm(){
+
         submitBtn.waitUntilClickable().click();
     }
     public void closeForm(){
         closeFormBtn.click();
-    }
-    public void navToContactForm(){
-        contactLink.click();
     }
     public String getAlertMessage(){
         Alert alert = getDriver().switchTo().alert();

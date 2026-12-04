@@ -23,7 +23,7 @@ public class ContactStepDefs {
     @Given("i have clicked contacts")
     public void iHaveClickedContacts() {
         homePage.open();
-        contactPage.navToContactForm();
+        homePage.navToContactForm();
     }
 
     @When("i enter my {string} {string} and {string}")
