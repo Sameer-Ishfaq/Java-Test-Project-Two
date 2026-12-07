@@ -2,7 +2,6 @@ package com.sparta.steps;
 
 import com.sparta.pages.HomePage;
 import com.sparta.pages.LoginPage;
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -11,7 +10,7 @@ import org.hamcrest.Matchers;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 
-public class LoginSetpDefs {
+public class LoginStepDefs {
     HomePage homePage;
     LoginPage loginPage;
 

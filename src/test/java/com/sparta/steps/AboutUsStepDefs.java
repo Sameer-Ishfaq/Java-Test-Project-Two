@@ -1,6 +1,7 @@
+package com.sparta.steps;
+
 import com.sparta.pages.AboutUsPage;
 import com.sparta.pages.HomePage;
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
