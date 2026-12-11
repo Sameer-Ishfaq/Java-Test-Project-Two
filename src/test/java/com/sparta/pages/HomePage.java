@@ -7,6 +7,8 @@ import net.serenitybdd.core.pages.WebElementFacade;
 import net.thucydides.core.annotations.findby.By;
 import org.openqa.selenium.WebElement;
 
+import java.time.Duration;
+
 @DefaultUrl("https://demoblaze.com/")
 public class HomePage extends PageObject {
 
@@ -132,9 +134,10 @@ public class HomePage extends PageObject {
     public void clickProduct(String productName){
 
         WebElementFacade product = find(By.linkText(productName));
-        //evaluateJavascript("arguments[0].scrollIntoView(true);", product);
         product.waitUntilVisible();
         product.click();
+
+        withTimeoutOf(Duration.ofSeconds(10));
     }
 
 

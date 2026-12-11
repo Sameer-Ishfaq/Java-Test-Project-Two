@@ -1,4 +1,4 @@
-package com.sparta.steps;
+package com.sparta.steps.credentialsStepDefs;
 
 import com.sparta.pages.HomePage;
 import com.sparta.pages.LoginPage;

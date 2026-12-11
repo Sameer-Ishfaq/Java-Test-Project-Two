@@ -1,4 +1,4 @@
-package com.sparta.steps;
+package com.sparta.steps.aboutUsStepDefs;
 
 import com.sparta.pages.AboutUsPage;
 import com.sparta.pages.HomePage;

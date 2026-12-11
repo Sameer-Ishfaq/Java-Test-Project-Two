@@ -1,7 +1,6 @@
-package com.sparta.steps;
+package com.sparta.steps.homeStepDefs;
 
 import com.sparta.pages.HomePage;
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -9,7 +8,7 @@ import org.hamcrest.Matchers;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 
-public class HomeStepDefs {
+public class NavigationStepDefs {
     HomePage homePage;
 
     @Given("i am on the home page")
@@ -46,7 +45,11 @@ public class HomeStepDefs {
     public void iClickTheProductLogo() {
         homePage.clickProductLogo();
     }
-
+    @When("i click on any of the {string}")
+    public void iClickOnAnyOfThe(String arg0) {
+        // homePage.clickProduct("Samsung galaxy s6");
+        homePage.clickProduct("Sony vaio i5");
+    }
     @Then("i should be directed to the phones page")
     public void iShouldBeDirectedToThePhonesPage() {
         assertThat(homePage.isOnPhonePage(), Matchers.is(true));
@@ -67,15 +70,10 @@ public class HomeStepDefs {
         assertThat(homePage.getHomePage(), Matchers.is("https://www.demoblaze.com/index.html"));
     }
 
-    @When("i click on any of the {string}")
-    public void iClickOnAnyOfThe(String arg0) {
-       // homePage.clickProduct("Samsung galaxy s6");
-        homePage.clickProduct("Sony vaio i5");
-    }
-
     @Then("i should be taken to their respective locations")
     public void iShouldBeTakenToTheirRespectiveLocations() {
      //   assertThat(homePage.getDriver().getCurrentUrl(), Matchers.is("https://demoblaze.com/prod.html?idp_=1"));
         assertThat(homePage.getDriver().getCurrentUrl(), Matchers.is("https://demoblaze.com/prod.html?idp_=8"));
     }
+
 }

@@ -1,9 +1,8 @@
-package com.sparta.steps;
+package com.sparta.steps.contactUsStepDefs;
 
 import com.sparta.pages.ContactPage;
 import com.sparta.pages.HomePage;
 
-import io.cucumber.java.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
